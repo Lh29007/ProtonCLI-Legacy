@@ -103,3 +103,11 @@ MIT. See [LICENSE](LICENSE).
 
 Proton-CLI is an independent community project. Valve did not write it, approve
 it, or hear about it before it existed.
+
+---
+
+## Archived
+
+This repository is archived and remains here for legacy purposes.
+
+Active development has moved to [Kompat](https://github.com/Lh29007/Kompat).
